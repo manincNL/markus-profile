@@ -6,7 +6,55 @@
     <description>Recent content in Posts on Markus van Duijn | Profile</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Apr 2025 09:30:00 -0100</lastBuildDate><atom:link href="https://markusvanduijn.nl/posts/index.xml" rel="self" type="application/rss+xml" /><item>
+    <lastBuildDate>Thu, 26 Jun 2025 20:57:25 -0100</lastBuildDate><atom:link href="https://markusvanduijn.nl/posts/index.xml" rel="self" type="application/rss+xml" /><item>
+      <title>Energy in Motion: The Realities of Home Batteries and Energy Balancing</title>
+      <link>https://markusvanduijn.nl/posts/energy-in-motion/</link>
+      <pubDate>Thu, 26 Jun 2025 20:57:25 -0100</pubDate>
+      
+      <guid>https://markusvanduijn.nl/posts/energy-in-motion/</guid>
+      <description>&lt;p&gt;On May 15th, I installed a home battery to store solar power and reduce my reliance on the grid. In my previous post /&amp;ldquo;Green Energy/&amp;rdquo;, I outlined the reasons for going solar. But now the numbers are in, and the story is more complex than I initially expected.&lt;/p&gt;
+&lt;p&gt;How the System Works
+Here&amp;rsquo;s a quick summary of the energy flows:&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;energy.png&#34; alt=&#34;energy streams&#34;&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Solar generation: 776.99 kWh
+&lt;ul&gt;
+&lt;li&gt;480.00 kWh fed directly to the grid&lt;/li&gt;
+&lt;li&gt;149.10 kWh used immediately in the home&lt;/li&gt;
+&lt;li&gt;237.70 kWh stored in the battery
+&lt;ul&gt;
+&lt;li&gt;After 10.49% storage loss, 183.71 kWh went to the home and 29.04 kWh back to the grid&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Grid import: 1217.60 kWh
+&lt;ul&gt;
+&lt;li&gt;168.00 kWh direct to the home&lt;/li&gt;
+&lt;li&gt;1049.60 kWh stored in the battery
+&lt;ul&gt;
+&lt;li&gt;Resulting in 929.30 kWh sent back to the grid during demand peaks&lt;/li&gt;
+&lt;li&gt;Only 10.15 kWh used by the home&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;📉 Battery Round-Trip Efficiency (RTE): 89.51%
+⚠️ Total loss due to storage inefficiency: 135.10 kWh&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>Code Is Not Enough: The Human Side of DevOps</title>
+      <link>https://markusvanduijn.nl/posts/soft-skills/</link>
+      <pubDate>Fri, 02 May 2025 21:49:00 -0100</pubDate>
+      
+      <guid>https://markusvanduijn.nl/posts/soft-skills/</guid>
+      <description>&lt;p&gt;In the world of DevOps, we talk a lot about tools, automation, and technical excellence. Pipelines, cloud-native architectures, infrastructure as code. But amidst all that tech, we often forget the most critical component of all: people.&lt;/p&gt;
+&lt;p&gt;Years ago, I worked with a brilliant Java developer. He had a hearing aid, which he switched off every morning as he sat down to code. All day long, he worked in silence—fully focused, fully isolated. At the end of the day, he’d turn the device back on and re-enter the world. It was effective for deep work, but completely disconnected from the team and the business context.&lt;/p&gt;</description>
+    </item>
+    
+    <item>
       <title>Don’t Switch Off Your Panels — You’re Missing the Point</title>
       <link>https://markusvanduijn.nl/posts/energy-tariffs/</link>
       <pubDate>Mon, 21 Apr 2025 09:30:00 -0100</pubDate>

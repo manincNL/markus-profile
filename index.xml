@@ -2,16 +2,27 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Markus van Duijn | Profile</title>
-    <link>https://markusvanduijn.nl/</link>
+    <link>http://localhost:1313/</link>
     <description>Recent content on Markus van Duijn | Profile</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 26 Jun 2025 20:57:25 -0100</lastBuildDate><atom:link href="https://markusvanduijn.nl/index.xml" rel="self" type="application/rss+xml" /><item>
+    <lastBuildDate>Fri, 17 Apr 2026 15:28:00 -0100</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" /><item>
+      <title>One Year with Zonneplan — The Reality Behind the Promise</title>
+      <link>http://localhost:1313/posts/1-year-reality/</link>
+      <pubDate>Fri, 17 Apr 2026 15:28:00 -0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/1-year-reality/</guid>
+      <description>&lt;p&gt;A year ago, I made a deliberate decision. Not just to install solar panels or to add a home battery, but to fundamentally change how I interact with energy.&lt;/p&gt;
+&lt;p&gt;In earlier posts, I argued that energy is shifting from something static to something dynamic — something you don’t just consume, but actively manage. At the time, that was still largely a belief.&lt;/p&gt;
+&lt;p&gt;Now, one year in, I finally have something better than opinions:&lt;/p&gt;</description>
+    </item>
+    
+    <item>
       <title>Energy in Motion: The Realities of Home Batteries and Energy Balancing</title>
-      <link>https://markusvanduijn.nl/posts/energy-in-motion/</link>
+      <link>http://localhost:1313/posts/energy-in-motion/</link>
       <pubDate>Thu, 26 Jun 2025 20:57:25 -0100</pubDate>
       
-      <guid>https://markusvanduijn.nl/posts/energy-in-motion/</guid>
+      <guid>http://localhost:1313/posts/energy-in-motion/</guid>
       <description>&lt;p&gt;On May 15th, I installed a home battery to store solar power and reduce my reliance on the grid. In my previous post /&amp;ldquo;Green Energy/&amp;rdquo;, I outlined the reasons for going solar. But now the numbers are in, and the story is more complex than I initially expected.&lt;/p&gt;
 &lt;p&gt;How the System Works
 Here&amp;rsquo;s a quick summary of the energy flows:&lt;/p&gt;
@@ -46,30 +57,30 @@ Here&amp;rsquo;s a quick summary of the energy flows:&lt;/p&gt;
     
     <item>
       <title>Code Is Not Enough: The Human Side of DevOps</title>
-      <link>https://markusvanduijn.nl/posts/soft-skills/</link>
+      <link>http://localhost:1313/posts/soft-skills/</link>
       <pubDate>Fri, 02 May 2025 21:49:00 -0100</pubDate>
       
-      <guid>https://markusvanduijn.nl/posts/soft-skills/</guid>
+      <guid>http://localhost:1313/posts/soft-skills/</guid>
       <description>&lt;p&gt;In the world of DevOps, we talk a lot about tools, automation, and technical excellence. Pipelines, cloud-native architectures, infrastructure as code. But amidst all that tech, we often forget the most critical component of all: people.&lt;/p&gt;
 &lt;p&gt;Years ago, I worked with a brilliant Java developer. He had a hearing aid, which he switched off every morning as he sat down to code. All day long, he worked in silence—fully focused, fully isolated. At the end of the day, he’d turn the device back on and re-enter the world. It was effective for deep work, but completely disconnected from the team and the business context.&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Don’t Switch Off Your Panels — You’re Missing the Point</title>
-      <link>https://markusvanduijn.nl/posts/energy-tariffs/</link>
+      <link>http://localhost:1313/posts/energy-tariffs/</link>
       <pubDate>Mon, 21 Apr 2025 09:30:00 -0100</pubDate>
       
-      <guid>https://markusvanduijn.nl/posts/energy-tariffs/</guid>
+      <guid>http://localhost:1313/posts/energy-tariffs/</guid>
       <description>&lt;p&gt;Lately, I’ve come across more and more people saying they won’t install solar panels — or worse, that they’re switching them off — because of the so-called feed-in penalty. And honestly, that frustrates me.&lt;/p&gt;
 &lt;p&gt;Not because I think everyone must have solar panels. But because this one change — a small adjustment in how feed-in energy is compensated — is being treated as if it wipes out the entire value of going solar. It doesn’t. Not even close.&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Still Going Solar: A Personal Case for Energy Independence</title>
-      <link>https://markusvanduijn.nl/posts/green-energy/</link>
+      <link>http://localhost:1313/posts/green-energy/</link>
       <pubDate>Sun, 20 Apr 2025 09:30:00 -0100</pubDate>
       
-      <guid>https://markusvanduijn.nl/posts/green-energy/</guid>
+      <guid>http://localhost:1313/posts/green-energy/</guid>
       <description>&lt;p&gt;During a recent episode of the Bright podcast, someone said it:
 “Solar panels are becoming something for nerds again.”&lt;/p&gt;
 &lt;p&gt;And you know what? I kind of agree. With net metering being phased out and electricity markets becoming more complex, solar isn’t just plug-and-play anymore. It takes research. Curiosity. A bit of obsession with graphs and peak hours.&lt;/p&gt;
@@ -78,10 +89,10 @@ Here&amp;rsquo;s a quick summary of the energy flows:&lt;/p&gt;
     
     <item>
       <title>Why Learning Cultures Are the Key to High-Performing Engineering Teams</title>
-      <link>https://markusvanduijn.nl/posts/learning-culture/</link>
+      <link>http://localhost:1313/posts/learning-culture/</link>
       <pubDate>Wed, 09 Apr 2025 20:21:25 -0100</pubDate>
       
-      <guid>https://markusvanduijn.nl/posts/learning-culture/</guid>
+      <guid>http://localhost:1313/posts/learning-culture/</guid>
       <description>&lt;p&gt;In today’s fast-moving tech landscape, tools and frameworks evolve at a pace that can leave even the best teams struggling to keep up. But high performance in engineering isn’t just about staying current with technology — it’s about building a culture where learning is embedded into the way teams think, collaborate, and grow. As an Engineering Manager, I’ve seen firsthand how fostering a culture of continuous learning isn’t a “nice to have” — it’s a strategic advantage. In this post, I’ll share what a true learning culture looks like, why it matters, and how you can start building one in your own team.&lt;/p&gt;</description>
     </item>
     
@@ -112,10 +123,10 @@ Here&amp;rsquo;s a quick summary of the energy flows:&lt;/p&gt;
     
     <item>
       <title>Introduction</title>
-      <link>https://markusvanduijn.nl/notes/go/basic/introduction/</link>
+      <link>http://localhost:1313/notes/go/basic/introduction/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>https://markusvanduijn.nl/notes/go/basic/introduction/</guid>
+      <guid>http://localhost:1313/notes/go/basic/introduction/</guid>
       <description>&lt;div class=&#34;note-card &#34;&gt;
     &lt;div class=&#34;item&#34;&gt;
         &lt;h5 class=&#34;note-title&#34;&gt;&lt;span&gt;Hello World&lt;/span&gt;&lt;/h5&gt;
@@ -177,10 +188,10 @@ Here&amp;rsquo;s a quick summary of the energy flows:&lt;/p&gt;
     
     <item>
       <title>Basic Types</title>
-      <link>https://markusvanduijn.nl/notes/go/basic/types/</link>
+      <link>http://localhost:1313/notes/go/basic/types/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>https://markusvanduijn.nl/notes/go/basic/types/</guid>
+      <guid>http://localhost:1313/notes/go/basic/types/</guid>
       <description>&lt;div class=&#34;note-card &#34;&gt;
     &lt;div class=&#34;item&#34;&gt;
         &lt;h5 class=&#34;note-title&#34;&gt;&lt;span&gt;Strings&lt;/span&gt;&lt;/h5&gt;
@@ -246,10 +257,10 @@ Here&amp;rsquo;s a quick summary of the energy flows:&lt;/p&gt;
     
     <item>
       <title>Flow Control</title>
-      <link>https://markusvanduijn.nl/notes/go/basic/flow-control/</link>
+      <link>http://localhost:1313/notes/go/basic/flow-control/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>https://markusvanduijn.nl/notes/go/basic/flow-control/</guid>
+      <guid>http://localhost:1313/notes/go/basic/flow-control/</guid>
       <description>&lt;div class=&#34;note-card &#34;&gt;
     &lt;div class=&#34;item&#34;&gt;
         &lt;h5 class=&#34;note-title&#34;&gt;&lt;span&gt;Condition&lt;/span&gt;&lt;/h5&gt;
@@ -317,10 +328,10 @@ Here&amp;rsquo;s a quick summary of the energy flows:&lt;/p&gt;
     
     <item>
       <title>File Manipulation</title>
-      <link>https://markusvanduijn.nl/notes/go/advanced/files/</link>
+      <link>http://localhost:1313/notes/go/advanced/files/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>https://markusvanduijn.nl/notes/go/advanced/files/</guid>
+      <guid>http://localhost:1313/notes/go/advanced/files/</guid>
       <description>&lt;div class=&#34;note-card &#34;&gt;
     &lt;div class=&#34;item&#34;&gt;
         &lt;h5 class=&#34;note-title&#34;&gt;&lt;span&gt;Condition&lt;/span&gt;&lt;/h5&gt;
@@ -344,10 +355,10 @@ Here&amp;rsquo;s a quick summary of the energy flows:&lt;/p&gt;
     
     <item>
       <title>Bash Variables</title>
-      <link>https://markusvanduijn.nl/notes/bash/basic/</link>
+      <link>http://localhost:1313/notes/bash/basic/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>https://markusvanduijn.nl/notes/bash/basic/</guid>
+      <guid>http://localhost:1313/notes/bash/basic/</guid>
       <description>&lt;div class=&#34;note-card &#34;&gt;
     &lt;div class=&#34;item&#34;&gt;
         &lt;h5 class=&#34;note-title&#34;&gt;&lt;span&gt;Variable&lt;/span&gt;&lt;/h5&gt;

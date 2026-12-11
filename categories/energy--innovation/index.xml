@@ -2,16 +2,16 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Energy &amp; Innovation on Markus van Duijn | Profile</title>
-    <link>https://markusvanduijn.nl/categories/energy--innovation/</link>
+    <link>http://localhost:32876/categories/energy--innovation/</link>
     <description>Recent content in Energy &amp; Innovation on Markus van Duijn | Profile</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 17 Apr 2026 15:28:00 -0100</lastBuildDate><atom:link href="https://markusvanduijn.nl/categories/energy--innovation/index.xml" rel="self" type="application/rss+xml" /><item>
+    <lastBuildDate>Fri, 17 Apr 2026 15:28:00 -0100</lastBuildDate><atom:link href="http://localhost:32876/categories/energy--innovation/index.xml" rel="self" type="application/rss+xml" /><item>
       <title>One Year with Zonneplan — The Reality Behind the Promise</title>
-      <link>https://markusvanduijn.nl/posts/one-year-reality/</link>
+      <link>http://localhost:32876/posts/one-year-reality/</link>
       <pubDate>Fri, 17 Apr 2026 15:28:00 -0100</pubDate>
       
-      <guid>https://markusvanduijn.nl/posts/one-year-reality/</guid>
+      <guid>http://localhost:32876/posts/one-year-reality/</guid>
       <description>&lt;p&gt;A year ago, I made a deliberate decision. Not just to install solar panels or to add a home battery, but to fundamentally change how I interact with energy.&lt;/p&gt;
 &lt;p&gt;In earlier posts, I argued that energy is shifting from something static to something dynamic — something you don’t just consume, but actively manage. At the time, that was still largely a belief.&lt;/p&gt;
 &lt;p&gt;Now, one year in, I finally have something better than opinions:&lt;/p&gt;</description>
@@ -19,10 +19,10 @@
     
     <item>
       <title>Energy in Motion: The Realities of Home Batteries and Energy Balancing</title>
-      <link>https://markusvanduijn.nl/posts/energy-in-motion/</link>
+      <link>http://localhost:32876/posts/energy-in-motion/</link>
       <pubDate>Thu, 26 Jun 2025 20:57:25 -0100</pubDate>
       
-      <guid>https://markusvanduijn.nl/posts/energy-in-motion/</guid>
+      <guid>http://localhost:32876/posts/energy-in-motion/</guid>
       <description>&lt;p&gt;On May 15th, I installed a home battery to store solar power and reduce my reliance on the grid. In my previous post /&amp;ldquo;Green Energy/&amp;rdquo;, I outlined the reasons for going solar. But now the numbers are in, and the story is more complex than I initially expected.&lt;/p&gt;
 &lt;p&gt;How the System Works
 Here&amp;rsquo;s a quick summary of the energy flows:&lt;/p&gt;
@@ -57,20 +57,20 @@ Here&amp;rsquo;s a quick summary of the energy flows:&lt;/p&gt;
     
     <item>
       <title>Don’t Switch Off Your Panels — You’re Missing the Point</title>
-      <link>https://markusvanduijn.nl/posts/energy-tariffs/</link>
+      <link>http://localhost:32876/posts/energy-tariffs/</link>
       <pubDate>Mon, 21 Apr 2025 09:30:00 -0100</pubDate>
       
-      <guid>https://markusvanduijn.nl/posts/energy-tariffs/</guid>
+      <guid>http://localhost:32876/posts/energy-tariffs/</guid>
       <description>&lt;p&gt;Lately, I’ve come across more and more people saying they won’t install solar panels — or worse, that they’re switching them off — because of the so-called feed-in penalty. And honestly, that frustrates me.&lt;/p&gt;
 &lt;p&gt;Not because I think everyone must have solar panels. But because this one change — a small adjustment in how feed-in energy is compensated — is being treated as if it wipes out the entire value of going solar. It doesn’t. Not even close.&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Still Going Solar: A Personal Case for Energy Independence</title>
-      <link>https://markusvanduijn.nl/posts/green-energy/</link>
+      <link>http://localhost:32876/posts/green-energy/</link>
       <pubDate>Sun, 20 Apr 2025 09:30:00 -0100</pubDate>
       
-      <guid>https://markusvanduijn.nl/posts/green-energy/</guid>
+      <guid>http://localhost:32876/posts/green-energy/</guid>
       <description>&lt;p&gt;During a recent episode of the Bright podcast, someone said it:
 “Solar panels are becoming something for nerds again.”&lt;/p&gt;
 &lt;p&gt;And you know what? I kind of agree. With net metering being phased out and electricity markets becoming more complex, solar isn’t just plug-and-play anymore. It takes research. Curiosity. A bit of obsession with graphs and peak hours.&lt;/p&gt;
